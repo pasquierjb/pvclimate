@@ -1,0 +1,19 @@
+[project]
+name = "pvclimate"
+version = "0.0.1"
+description = "PV yield computation from CMIP6 climate projections"
+authors = [{name="Jean-Baptiste Pasquier"}]
+dependencies = [
+    "numpy",
+    "pandas",
+    "xarray",
+    "pvlib",
+    "xclim",
+    "scikit-learn",
+    "xgboost",
+    "python-dotenv"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
